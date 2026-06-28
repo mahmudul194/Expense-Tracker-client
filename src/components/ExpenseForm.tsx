@@ -1,1 +1,1 @@
-export default function ExpenseForm() { return <div>Expense Form</div> }
+export default function ExpenseForm() { return <div>Form UI Built</div> }
