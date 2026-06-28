@@ -1,0 +1,1 @@
+export default function ExpenseList() { return <div>Expense List</div> }
