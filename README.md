@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Expense Tracker (Frontend)
+
+This is the frontend application for the Expense Tracker project. It is built using modern web technologies to provide a clean, responsive, and intuitive user interface for managing daily expenses.
+
+## Tech Stack
+- **Framework:** Next.js (React)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Data Fetching:** Axios
+- **Charts:** Recharts
+- **Forms & Dates:** React Datepicker
+
+## Features
+- **Dashboard Overview:** View all your expenses in a comprehensive list.
+- **Add New Expenses:** Easily log new expenses with titles, amounts, categories, and dates.
+- **Visual Analytics:** View a dynamic pie chart summarizing your spending by category.
+- **Responsive Design:** Fully responsive layout that works seamlessly on desktop, tablet, and mobile devices.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/mahmudul194/Expense-Tracker-client.git
+   ```
+2. Navigate into the project directory:
+   ```bash
+   cd Expense-Tracker-client
+   ```
+3. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running Locally
+To start the development server, run:
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the application.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## API Integration
+This frontend connects to the Expense Tracker backend API. Ensure the backend server is running concurrently on port `5000` (or configure the base URL accordingly in the source code if deployed).
